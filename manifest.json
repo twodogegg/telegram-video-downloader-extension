@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram 当前视频下载",
+  "description": "下载 Telegram Web 媒体查看器中当前打开的视频。",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://web.telegram.org/*"],
+  "action": {
+    "default_title": "下载当前 Telegram 视频",
+    "default_popup": "popup.html"
+  }
+}

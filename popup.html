@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Telegram 视频下载</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Telegram 视频下载</h1>
+      <p>先在 Telegram Web 中打开目标视频。</p>
+      <label for="filename">文件名</label>
+      <input id="filename" type="text" spellcheck="false">
+      <button id="download" type="button">下载当前视频</button>
+      <output id="status" aria-live="polite"></output>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
